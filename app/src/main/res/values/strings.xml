@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">AppPeramal</string>
+    <string name="header_title">APLIKASI PERAMAL ANGKA</string>
+    <string name="title_peramal">Aplikasi Peramal</string>
+    <string name="subtitle_peramal">Temukan apa yang ada di pikiranmu...</string>
+    <string name="hint_input1">Angka Pertama</string>
+    <string name="hint_input2">Angka Kedua</string>
+    <string name="btn_label">Mulai Meramal</string>
+    <string name="result_label">Ramalan Saya:</string>
+    <string name="result_desc">Ini adalah angka yang Anda pikirkan!</string>
 </resources>
